@@ -1,6 +1,13 @@
 # Changelog
 
 
+## [0.24.9](https://github.com/Blobfolio/adbyss/releases/tag/v0.24.9) - 2026-12-24
+
+### Changed
+
+* Update suffix database
+
+
 ## [0.24.8](https://github.com/Blobfolio/adbyss/releases/tag/v0.24.8) - 2026-11-12
 
 ### Changed
