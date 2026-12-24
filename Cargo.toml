@@ -9,7 +9,7 @@ members = [
 argyle = "0.16.*"
 brunch = "0.12.*"
 dactyl = "0.14.*"
-fyi_msg = "2.7.*"
+fyi_msg = "2.8.*"
 idna = "1.0.0"
 regex = "1.13.*"
 serde = "1.0.*"
@@ -27,7 +27,7 @@ version = "3.0.*"
 default-features = false
 
 [workspace.dependencies.nix]
-version = "0.31.*"
+version = "0.32.*"
 default-features = false
 
 [workspace.dependencies.serde_core]
